@@ -1,0 +1,1 @@
+# Wiki projektu 5P4C3-5H00T3R ![*Grafika poglądowa*(nie ma nic wspólnego z ostatecznym wyglądem projektu) ;-;](https://www.researchgate.net/publication/340572670/figure/fig4/AS:953568597123073@1604359878336/Space-Shooter-screenshot.ppm)
